@@ -1,0 +1,48 @@
+.App {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+display: flex;
+width: 100%;
+height: 100%;
+}
+.leftsidehome{
+  flex: 0.155;
+  padding: 25px 10px;
+  position: relative;
+}
+.middlesidehome{
+  flex: 0.6;
+  border-left: 1px solid #e1e1e1;
+  flex-direction: column;
+  box-sizing: border-box;
+
+}
+.rightsidehome{
+  flex: 0.245;
+}
+/* Tablet */
+@media screen and (min-width:920px) and (max-width:1140px){
+.rightsidehome{
+display: none;
+}
+.leftsidehome{
+flex: 0.2;
+}
+.middlesidehome{
+flex: 0.8;
+}
+}
+
+/* Mobile */
+@media screen and (min-width:320px) and (max-width:920px){
+.rightsidehome{
+display: none;
+}
+.leftsidehome{
+display: none;
+}
+.middlesidehome{
+flex: 1;
+}
+}
